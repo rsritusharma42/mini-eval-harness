@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-eval-harness"
+version = "0.1.0"
+description = "Run a prompt set through an LLM and grade the replies with transparent, rule-based checks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+anthropic = ["anthropic"]
+
+[project.scripts]
+evalharness = "evalharness.cli:main"
+
+[tool.setuptools]
+packages = ["evalharness"]

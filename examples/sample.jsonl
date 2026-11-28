@@ -1,0 +1,4 @@
+{"id": "ex-001", "category": "arithmetic", "prompt": "A train leaves at 9:40 and arrives at 12:15 the same day. How many minutes is the journey?", "answer": "155", "final_answer": true, "checks": [{"type": "numeric"}]}
+{"id": "ex-002", "category": "probability", "prompt": "You roll two fair six-sided dice. What is the probability that the total is 7? Give a fraction in lowest terms.", "answer": "1/6", "final_answer": true, "checks": [{"type": "numeric"}]}
+{"id": "ex-003", "category": "logic", "prompt": "If no reptiles have fur and all snakes are reptiles, can a snake have fur? Answer yes or no.", "answer": "no", "final_answer": true, "checks": [{"type": "exact"}]}
+{"id": "ex-004", "category": "instruction-following", "prompt": "Give exactly two words that describe the moon, on two separate lines, with nothing else.", "answer": "Bright\nDistant", "final_answer": false, "checks": [{"type": "line_count", "value": 2}, {"type": "max_words", "value": 2}]}
